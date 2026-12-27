@@ -1,5 +1,6 @@
 name: Deploy Pages
 
+# Deploys the latest static build from the chat workspace tunnel.
 on:
   push:
     branches: [main]
